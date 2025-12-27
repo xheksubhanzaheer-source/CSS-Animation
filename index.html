@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animations</title>
+    <style>
+        .container {
+            background-color: rgb(28, 167, 167);
+            height: 80vh;
+            width: 30vw;
+        }
+
+        .box {
+            width: 34px;
+            height: 45px;
+            /* background-color: aqua; */
+            animation-name: website;
+            animation-duration: 3s;
+            animation-iteration-count: 1 time;
+            /* animation-timing-function: ease-in-out; */
+            animation-timing-function: cubic-bezier(0.42, 0.78, 1, 0.15);
+            animation-delay: 1s;
+            animation-direction: alternate;
+            animation-fill-mode: none;
+
+            /* animation-play-state: running; */
+
+            /* animation: website alternate-reverse cubic-bezier(
+        0.42, 0.78, 1, 0.15) 3s infinite direction fill-mode;   ------Short hand*/
+        /* .@keyframes 2{
+            animation: 2 3s ease-in-out 1s 1 time ;
+        } */
+
+
+        }
+
+        @keyframes website {
+            from {
+                background-color: red;
+            }
+
+            to {
+                background-color: yellow;
+                transform: translateX(1000px);
+            }
+        }
+
+        @keyframes 2 {
+            0% {
+                transform: rotate(100deg);
+            }
+
+            20% {
+                transform: rotate(200deg);
+            }
+
+            50% {
+                transform: rotate(220deg);
+            }
+
+            80% {
+                transform: rotate(300deg);
+            }
+
+            100% {
+                transform: rotate(310deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            Box
+        </div>
+    </div>
+</body>
+
+</html>
